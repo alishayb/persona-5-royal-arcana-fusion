@@ -1,18 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&display=swap");
 @import "tailwindcss";
 
 @theme {
-  --font-arsenal: "Arsenal", sans-serif; 
+  --font-arsenal: "Arsenal", sans-serif;
   --color-red-p5r: #d92323;
+  --color-yellow-p5r: #f2e852;
 }
 
 body {
-  background-image: url('/persona-5-wallpaper-preview.jpg');
+  background-image: url("/persona-5-wallpaper-preview.jpg");
   background-repeat: no-repeat;
   background-size: cover;
-  background-color:rgba(13, 13, 13, 0.9);
+  background-color: rgba(13, 13, 13, 0.9);
   background-blend-mode: multiply;
   font-family: var(--font-arsenal);
-  min-width: 100vw;
+  width: 100vw;
   min-height: 100vh;
 }
